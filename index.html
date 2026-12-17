@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="CORTEX — plataforma IoT para gestão de facilities, desenvolvida pela equipe Jumpers com a JLL.">
+  <title>CORTEX — Jumpers × JLL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+  <nav class="topbar" aria-label="Navegação principal">
+    <a class="wordmark" href="#topo"><img src="assets/cortex-logo.png" alt="CORTEX"></a>
+    <div class="nav-links"><a href="#equipe">Equipe</a><a href="#projeto">Projeto</a><a href="#evidencias">Evidências</a><a href="#viabilidade">Viabilidade</a></div>
+    <span class="nav-meta">INTELI <i>×</i> JLL <b>·</b> 2026</span>
+  </nav>
+
+  <main id="topo">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">JUMPERS · GRUPO 02 · MÓDULO 4</p>
+        <h1 id="hero-title">Gestão predial com <span>dados conectados.</span></h1>
+        <p class="hero-lede">Criamos com a JLL uma plataforma IoT que conecta sensores, software e operação predial. O CORTEX transforma leituras de equipamentos e edifícios em alertas e indicadores úteis para agir.</p>
+        <a class="button" href="#projeto">Conheça o CORTEX <span aria-hidden="true">↓</span></a>
+        <div class="hero-badges" aria-label="Tecnologias principais"><span><b>01</b> ESP32 FÍSICO</span><span><b>02</b> MQTT COM TLS</span><span><b>03</b> FILA OFFLINE</span></div>
+        <dl class="hero-meta">
+          <div><dt>Parceiro</dt><dd>JLL</dd></div>
+          <div><dt>Solução</dt><dd>IoT para facilities</dd></div>
+          <div><dt>Stack</dt><dd>ESP32 · MQTT · API · React</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-visual">
+        <img src="assets/prototipo-em-operacao.jpeg" alt="Protótipo físico do CORTEX em bancada, com ESP32, sensores, medidor de vazão e visor de leitura">
+        <figcaption><span class="live-dot"></span> Protótipo físico · ESP32 e sensores <span class="fig-number">CORTEX / 01</span></figcaption>
+        <div class="visual-stamp"><span>CAPTURA LOCAL</span><b>Sensor + ESP32</b><span>PROTÓTIPO EM BANCADA</span></div>
+      </figure>
+    </section>
+
+    <section class="team-section section-band" id="equipe" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-intro">
+          <div><p class="kicker">ONE-PAGER · 01 / EQUIPE · 07 INTEGRANTES</p><h2 id="team-title">Sete pessoas.<br><em>Uma solução real.</em></h2></div>
+          <p>Somos sete estudantes que levaram o CORTEX da pesquisa à integração de um protótipo físico com uma plataforma web. Desde a primeira sprint, todo o grupo trabalhou no entendimento do negócio da JLL, do problema de facilities e das necessidades de técnicos e gestores. Essa investigação se traduziu em contexto de mercado, análise SWOT e das Cinco Forças de Porter, Value Proposition Canvas, personas, jornadas, riscos e requisitos. Essa base orientou a proposta de valor e as decisões da solução. Abra cada perfil para ver a formação, a experiência e a contribuição de cada integrante.</p>
+        </div>
+        <div class="team-grid">
+          <details class="person-card p-violet">
+            <summary><span class="avatar"><img src="assets/membro-gabriel.png" alt=""></span><span class="person-name">Gabriel Silva Domingos</span><span class="degree">Ciências da Computação</span><span class="role">Firmware · IoT · plataforma</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Ciência da Computação, desenvolvedor full stack e apaixonado por desenvolvimento de jogos. Está imerso na graduação, desenvolvendo projetos de alta complexidade e ampliando seu repertório técnico. No GameLab, liga de desenvolvimento de jogos, atua como game developer em diferentes áreas; na Inteli Júnior, trabalha como desenvolvedor full stack em projetos.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Principal autor técnico do sistema ponta a ponta: levou o protótipo do Wokwi ao ESP32 físico e conectou dispositivo, mensageria, API, banco e dashboard. Implementou MQTT com TLS e QoS 1, fila offline em SD com reenvio confirmado, firmware orientado a objetos, endpoints de consumo e CSV, autenticação, alertas, auditoria e deploy.</p><a class="profile-link" href="https://www.linkedin.com/in/gabriel-silva-domingos/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="person-card p-green">
+            <summary><span class="avatar"><img src="assets/membro-joao.png" alt=""></span><span class="person-name">João Glauco Freitas</span><span class="degree">Engenharia de Software</span><span class="role">Backend · integração · alertas</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Engenharia de Software, desenvolvedor full stack e apaixonado por tecnologia e negócios. Atualmente, dedica-se à graduação e aos projetos da faculdade, buscando constantemente aprimorar suas habilidades técnicas e sua visão de negócio. Participa da AgroTech Inteli, liga de tecnologia aplicada ao agronegócio, e da Inteli Júnior, empresa júnior da instituição. Atua como desenvolvedor nas duas, entregando soluções inovadoras para diferentes contextos e desafios.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Na primeira sprint, produziu a lista de materiais com imagens e a matriz de rastreabilidade de requisitos. Depois adaptou o script para o ESP32 físico e documentou os testes de bancada. Construiu a base MVC do backend, documentou as rotas da API, conectou o PostgreSQL e integrou frontend, backend e MQTT, permitindo substituir dados simulados por dados reais. Na evolução, migrou a persistência para Supabase, estruturou alertas e envio por e-mail, corrigiu uma falha de sessão no frontend e contribuiu para o rebranding visual do dashboard.</p><a class="profile-link" href="https://www.linkedin.com/in/joao-glauco/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="person-card p-orange">
+            <summary><span class="avatar"><img src="assets/membro-julia-2026.jpeg" alt=""></span><span class="person-name">Julia Jesus Bezerra</span><span class="degree">Administração Tech</span><span class="role">Produto · interface · pesquisa</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Administração com ênfase em Tecnologia no Inteli, apaixonada por pessoas, negócios, tecnologia e inovação. Busca conectar gestão e tecnologia para desenvolver soluções com impacto. Atua como Analista de Endomarketing na Inteli Júnior, no setor de Gente e Gestão, com iniciativas de engajamento, comunicação interna e desenvolvimento dos membros. Integra também a AgroTech, liga de agronegócio do Inteli, onde assumirá a vice-presidência de Business em 2027. Dedica-se aos projetos acadêmicos e ao desenvolvimento de habilidades de liderança e visão estratégica.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Na primeira sprint, pesquisou o contexto da indústria e a análise das Cinco Forças de Porter, além de organizar o guia de estilos. Construiu storyboards dos fluxos de técnico e gestor e ajudou a dar coesão à documentação. Também escreveu partes da introdução e do manual e produziu diagramas técnicos e materiais sobre os payloads MQTT. Na frente de produto, criou a primeira versão navegável do frontend em React + Vite, com telas para os dois perfis, alertas, limites e relatórios, responsividade, ícones e modo noturno.</p><a class="profile-link" href="https://www.linkedin.com/in/julia-bezerra-a872b5321/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="person-card p-blue">
+            <summary><span class="avatar"><img src="assets/membro-zaynne.jpg" alt=""></span><span class="person-name">Zaynne Feitoza Callera</span><span class="degree">Engenharia de Software</span><span class="role">UX · método · documentação</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Engenharia de Software e técnica em Informática, apaixonada por marketing, negócios, UX/UI e desenvolvimento. É diretora de Marketing e Design do Núcleo de Olimpíadas do Inteli, onde lidera a equipe responsável pela imagem e pela marca do núcleo, trabalhando para atrair talentos, ampliar a visibilidade e fortalecer sua reputação. Também se dedica aos projetos da graduação e ao aprimoramento contínuo de suas habilidades.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Na primeira sprint, elaborou a análise SWOT e a persona do técnico e colaborou na revisão da persona do gestor. Depois estruturou requisitos não funcionais com base na ISO 25010 e rastreabilidade, desenvolveu a metodologia RM-ODP, wireframes e testes de usabilidade e padronizou a documentação. Na etapa final, liderou a revisão do manual — com troubleshooting, resumo executivo e guia rápido — e criou a página de Ajuda do dashboard.</p><a class="profile-link" href="https://www.linkedin.com/in/zaynne-feitoza-callera-30282322a/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="person-card p-pink">
+            <summary><span class="avatar"><img src="assets/membro-isabella.png" alt=""></span><span class="person-name">Isabella Cristina Reis de Arruda</span><span class="degree">Sistemas de Informação</span><span class="role">Dados · arquitetura · operação</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Sistemas de Informação, desenvolvedora full stack e apaixonada por finanças e negócios. Busca integrar tecnologia, estratégia e mercado financeiro em projetos e iniciativas. Participa do Inteli Finance, liga de finanças do Inteli, como diretora de Marketing e analista de Macroeconomia Brasil. Também investe em formação e desenvolvimento profissional para ampliar seus conhecimentos sobre economia, investimentos, negócios e oportunidades de carreira.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Na primeira sprint, desenvolveu o Value Proposition Canvas e a persona do gestor, contribuindo para definir a proposta de valor a partir das necessidades da operação. Também atualizou regras de negócio e criou a logo do grupo. No desenvolvimento da plataforma, foi responsável por modelar e criar o banco de dados: desenhou o DER, implementou e refinou o schema e preparou os dados iniciais (seed) que sustentam a integração do sistema. Também documentou a arquitetura, escreveu a maior parte dos guias práticos do manual — da montagem à operação — e elaborou a viabilidade financeira.</p><a class="profile-link" href="https://www.linkedin.com/in/isabella-cristina-reis-de-arruda/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="person-card p-lime">
+            <summary><span class="avatar"><img src="assets/membro-maria-fernanda.png" alt=""></span><span class="person-name">Maria Fernanda Francisco</span><span class="degree">Engenharia da Computação</span><span class="role">Requisitos · validação · experimentação</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Engenharia da Computação no Inteli, bolsista Bloomberg Scholar e do Ismart, une criatividade e conhecimento técnico para desenvolver soluções de impacto. Atua nas áreas de Design e Marketing e de Projetos da Inteli Júnior e integra iniciativas de tecnologia e robótica como ThundeRatz, ArtroBots e o Coletivo Feminino Grace Hopper. Já participou de projetos com a MAHLE e a JLL, é voluntária de tecnologia no Litro de Luz e mentora de estudantes interessados em ingressar no Inteli.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Na primeira sprint, estruturou a matriz de riscos, requisitos funcionais e regras de negócio. Mapeou a jornada futura do usuário e, ao longo do projeto, manteve requisitos e rastreabilidade alinhados ao sistema implementado, incluindo diagramas UML de sequência e casos de teste. Também conduziu o experimento de circuito RC — da fundamentação às medições — e criou uma prova de conceito de chatbot RAG, da indexação à interface.</p><a class="profile-link" href="https://www.linkedin.com/in/maria-fernanda-francisco/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+          <details class="person-card p-yellow">
+            <summary><span class="avatar"><img src="assets/membro-beatriz.png" alt=""></span><span class="person-name">Beatriz Maia Reis</span><span class="degree">Administração Tech</span><span class="role">Negócio · testes · qualidade</span><span class="expand-mark">+</span></summary>
+            <div class="person-more"><p class="profile-label">APRESENTAÇÃO</p><p>Estudante de Administração com ênfase em Tecnologia no Inteli, interessada em mercado financeiro, negócios e tecnologia. Fez estágio de verão na VOGA, assessoria de investimentos parceira do BTG Pactual em Brasília, onde trabalhou com vendas, mapeamento de empresas e comercialização de produtos financeiros. Na graduação, desenvolve projetos com empresas parceiras, como a plataforma IoT para gestão de facilities criada com a JLL, em que trabalhou na documentação de negócio, no hardware e nas apresentações ao parceiro. Também tem experiência em análise de empresas, com um estudo sobre a Rede D'Or e outro em parceria com a Bradesco Saúde, sobre a operação com a OdontoPrev. Busca unir visão de negócios, finanças e tecnologia para atuar em setores essenciais, como saúde e alimentação.</p><p class="profile-label">CONTRIBUIÇÃO NO CORTEX</p><p>Na primeira sprint, escreveu e revisou partes centrais da narrativa de negócio: introdução, objetivos, proposta de solução e justificativa. Também trabalhou na jornada atual do usuário e na revisão formal dos artefatos. Depois criou casos de teste com evidências, contribuiu com a apresentação e com seções do manual e fechou pendências de feedback, incluindo a revisão da arquitetura. Sua participação no hardware foi de documentação dos circuitos; a implementação do firmware ficou com a frente técnica.</p><a class="profile-link" href="https://www.linkedin.com/in/beatriz-maia-reis-5b6593401/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+          </details>
+        </div>
+        </div>
+    </section>
+
+    <section class="project-section wrap" id="projeto" aria-labelledby="project-title">
+      <div class="section-intro project-intro" id="problema">
+        <div class="problem-thesis"><p class="kicker">ONE-PAGER · 02 / PROBLEMA</p><h2 id="project-title">O que <em>entendemos.</em></h2><p>Quando os dados chegam tarde — ou ficam espalhados — a equipe perde a oportunidade de agir no momento certo.</p></div>
+        <div class="problem-copy"><p>No cenário analisado com a JLL, o consumo de água e energia é apurado manualmente, muitas vezes a partir de faturas em formatos diferentes e sem integração com as concessionárias. Ao mesmo tempo, ativos críticos — como bombas, motores e climatização — seguem planos preventivos fixos, sem acompanhamento contínuo da condição real do equipamento. Assim, desperdícios podem passar despercebidos e falhas inesperadas podem interromper a operação; também há risco de intervenções desnecessárias.</p><p>Isso afeta diretamente técnicos de facilities, que precisam localizar e priorizar ocorrências, e gestores, que precisam entender o consumo e comparar edifícios para orientar decisões. Mapeamos o desafio a partir do contexto da JLL, das personas e jornadas de técnicos e gestores e dos requisitos documentados durante o projeto.</p></div>
+        <div class="problem-evidence"><div><b>O ponto cego</b><span>Sem telemetria e histórico reunidos, a operação reage depois do desperdício, da falha ou da parada.</span></div><div><b>O que os usuários precisam</b><span>O técnico precisa saber onde agir; o gestor precisa de uma visão consolidada e comparável de seus edifícios.</span></div></div>
+      </div>
+      <div class="project-showcase" id="proposta">
+        <figure class="dashboard-image"><img src="assets/dashboard-tecnico.jpeg" alt="Dashboard do técnico CORTEX, com indicadores de alertas e cartões para equipamentos que precisam de atenção"><figcaption>Dashboard do técnico · alertas e equipamentos</figcaption></figure>
+        <div class="showcase-copy">
+          <p class="kicker">ONE-PAGER · 03 / PROPOSTA</p><h3>Como resolvemos: da leitura do sensor à ação da equipe.</h3>
+          <p>O CORTEX combina um nó físico com ESP32 e uma plataforma web. O dado é capturado junto ao equipamento, transportado com segurança e apresentado conforme a decisão que cada perfil precisa tomar.</p>
+          <div class="signal-list"><div><b>01</b><span><strong>Mede e registra.</strong> Sensores de vazão, corrente e tensão alimentam o ESP32. As leituras podem ser vistas localmente e ficam registradas no cartão microSD.</span></div><div><b>02</b><span><strong>Envia com resiliência.</strong> MQTT com TLS e QoS 1 protege a comunicação; se a conexão cair, a fila offline guarda mensagens e permite reenviá-las com confirmação.</span></div><div><b>03</b><span><strong>Transforma dado em ação.</strong> API, banco e dashboard reúnem status, histórico e alertas: o técnico prioriza ocorrências e o gestor acompanha consumo por edifício, compara indicadores e exporta dados.</span></div></div>
+          <div class="stack-line"><span>ESP32</span><i>→</i><span>MQTT + TLS</span><i>→</i><span>API + banco</span><i>→</i><span>Dashboard</span></div>
+        </div>
+      </div>
+      <div class="second-showcase"><div><p class="kicker">VISÃO CONSOLIDADA DA OPERAÇÃO</p><h3>Consumo e alertas em uma visão para o gestor.</h3><p>O painel reúne alertas ativos, energia e água por edifício, além de informações sobre ativos e responsáveis. Isso ajuda o gestor a priorizar ocorrências e acompanhar o portfólio.</p></div><figure><img src="assets/dashboard-gestor.jpeg" alt="Dashboard do gestor CORTEX, com indicadores de alertas, consumo de energia e água e tabela de ocorrências"><figcaption>Dashboard do gestor · visão geral e alertas ativos</figcaption></figure></div>
+    </section>
+
+    <section class="evidence-section section-band" id="evidencias" aria-labelledby="evidence-title">
+      <div class="wrap">
+        <div class="section-intro"><div><p class="kicker">ONE-PAGER · 04 / EVIDÊNCIAS DO PROJETO</p><h2 id="evidence-title">Da descoberta<br>à <em>entrega final.</em></h2></div><p>O grupo percorreu cinco sprints, da descoberta do negócio ao protótipo físico e à plataforma integrada. Há firmware em ESP32, telemetria MQTT, backend e dashboards por perfil. Na Sprint 5, estamos finalizando o sistema e o protótipo e revisando a documentação para mantê-la fiel à solução implementada.</p></div>
+        <div class="timeline">
+          <article><span class="step">01</span><p class="kicker">SPRINT 01 · DESCOBRIR</p><h3>Entender antes de construir</h3><p>Todo o grupo trabalhou no entendimento do negócio da JLL, no recorte do problema e nas necessidades dos usuários. A sprint reuniu contexto de mercado, SWOT, Cinco Forças de Porter, Value Proposition Canvas, personas, jornadas, matriz de riscos, requisitos e proposta de valor.</p><small>Negócio · problema · usuários · proposta de valor</small></article>
+          <article><span class="step">02</span><p class="kicker">SPRINT 02 · PROTOTIPAR</p><h3>Primeiro nó IoT</h3><p>Firmware inicial, sensores, testes físicos e validação dos fluxos de técnico e gestor.</p><small>Wokwi · ESP32 · bancada</small></article>
+          <article><span class="step">03</span><p class="kicker">SPRINT 03 · CONECTAR</p><h3>Dados em trânsito</h3><p>Telemetria MQTT, API, banco e integração dos primeiros dados reais com a aplicação.</p><small>Firmware · backend · integração</small></article>
+          <article><span class="step">04</span><p class="kicker">SPRINT 04 · EVOLUIR</p><h3>Plataforma operacional</h3><p>Dashboard por perfil, alertas, gestão de acesso, indicadores, exportação e deploy.</p><small>Frontend · Supabase · segurança</small></article>
+          <article class="current-sprint"><span class="step">05</span><p class="kicker">SPRINT 05 · EM FINALIZAÇÃO</p><h3>Sistema, protótipo e documentação</h3><p>Fechamento dos últimos ajustes do sistema e do protótipo; revisão da documentação para refletir o que foi implementado.</p><small>Integração final · revisão · consistência</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="viability-section wrap" id="viabilidade" aria-labelledby="viability-title">
+      <div class="section-intro"><div><p class="kicker">ONE-PAGER · 04 / VIABILIDADE E INDICADORES</p><h2 id="viability-title">Valor demonstrado.<br><em>Próxima etapa: medir.</em></h2></div><p>Há um protótipo integrado, testes documentados, indicadores para acompanhar sustentabilidade e uma estimativa inicial de custos. O piloto é o próximo passo para medir benefícios e completar a análise de viabilidade.</p></div>
+      <div class="viability-grid">
+        <article class="viability-card"><span class="card-index">A · RESILIÊNCIA</span><h3>Continua mesmo sem conexão</h3><p>O dispositivo mantém leituras no microSD e o firmware enfileira mensagens offline para reenvio confirmado quando a conexão volta. MQTT com TLS e QoS 1 reforça a segurança e a entrega da telemetria.</p></article>
+        <article class="viability-card"><span class="card-index">B · VALIDAÇÃO</span><h3>Testado nos fluxos reais do produto</h3><p>As evidências registram alertas, equipamentos sem comunicação, permissões por perfil, leituras de consumo, comparações entre edifícios e segurança de acesso.</p></article>
+        <article class="viability-card"><span class="card-index">C · DECISÃO</span><h3>Do alerta ao benchmarking</h3><p>Técnicos acompanham ocorrências e gestores comparam consumo entre edifícios e exportam dados. Essa visão cria uma base para priorizar ações e investigar desvios.</p></article>
+      </div>
+      <section class="sustainability-panel" aria-labelledby="sustainability-title">
+        <div class="sustainability-heading"><p class="kicker">SUSTENTABILIDADE · INDICADORES DE CONSUMO</p><h3 id="sustainability-title">Eficiência que pode ser acompanhada.</h3><p>O CORTEX reúne leituras e histórico de água e energia para que gestores acompanhem tendências, comparem edifícios e identifiquem pontos que merecem investigação. EUI e WUI ajudam a transformar consumo em indicadores úteis para orientar decisões operacionais.</p></div>
+        <div class="sustainability-metrics"><div><span>EUI</span><p>Intensidade de uso de energia</p></div><div><span>WUI</span><p>Intensidade de uso de água</p></div></div>
+        <p class="sustainability-note">O protótipo oferece a base de monitoramento. A redução efetiva do consumo e o impacto ambiental precisam ser avaliados em um piloto, comparando os indicadores ao longo do tempo.</p>
+      </section>
+      <div class="finance-panel">
+        <div class="finance-heading"><p class="kicker">VIABILIDADE FINANCEIRA · ESTIMATIVA PARCIAL</p><h3>Os números de hoje, com as premissas à vista.</h3></div>
+        <div class="finance-numbers"><div><b>R$ 1.900</b><span>investimento acumulado conhecido em hardware</span></div><div><b>R$ 1.828,49</b><span>custo parcial por edifício na configuração principal com TUF</span></div><div><b>R$ 0</b><span>mão de obra acadêmica informada pela equipe</span></div></div>
+        <p class="finance-caveat">A estimativa não inclui instalação, conectividade, energia, manutenção, suporte e alguns componentes sem preço confirmado. Não há ainda economia medida nem base para afirmar ROI, payback, VPL ou TCO completos; a avaliação registrada é preliminar e inconclusiva.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><img src="assets/jumpers-logo.png" alt="Jumpers"><span>INTELI <i>×</i> JLL · CORTEX · 2026</span><a href="#topo">Voltar ao topo ↑</a></footer>
+  <div class="profile-backdrop" aria-hidden="true"></div>
+  <script>
+    const profileCards = [...document.querySelectorAll('.person-card')];
+    const profileBackdrop = document.querySelector('.profile-backdrop');
+
+    function closeProfiles() {
+      const opened = profileCards.find((card) => card.open);
+      profileCards.forEach((card) => { card.open = false; });
+      document.body.classList.remove('profile-open');
+      if (opened) opened.querySelector('summary').focus();
+    }
+
+    profileCards.forEach((card) => {
+      const summary = card.querySelector('summary');
+      summary.setAttribute('aria-haspopup', 'dialog');
+      card.addEventListener('toggle', () => {
+        if (card.open) {
+          profileCards.forEach((other) => { if (other !== card) other.open = false; });
+          card.setAttribute('role', 'dialog');
+          card.setAttribute('aria-modal', 'true');
+          card.setAttribute('aria-label', `Perfil de ${card.querySelector('.person-name').textContent}`);
+          summary.setAttribute('aria-expanded', 'true');
+          document.body.classList.add('profile-open');
+        } else {
+          card.removeAttribute('role');
+          card.removeAttribute('aria-modal');
+          card.removeAttribute('aria-label');
+          summary.setAttribute('aria-expanded', 'false');
+          if (!profileCards.some((other) => other.open)) document.body.classList.remove('profile-open');
+        }
+      });
+    });
+
+    profileBackdrop.addEventListener('click', closeProfiles);
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && profileCards.some((card) => card.open)) closeProfiles();
+    });
+
+    const revealTargets = document.querySelectorAll(
+      '.hero-copy, .hero-visual, .section-intro, .person-card, .project-showcase, .second-showcase, .timeline article, .viability-card, .sustainability-panel, .finance-panel, .next-step'
+    );
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      revealTargets.forEach((element) => {
+        element.dataset.reveal = '';
+        const position = element.parentElement ? [...element.parentElement.children].indexOf(element) : 0;
+        element.style.setProperty('--reveal-delay', `${Math.min(position, 5) * 65}ms`);
+      });
+      document.body.classList.add('reveal-ready');
+
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+      revealTargets.forEach((element) => revealObserver.observe(element));
+    }
+  </script>
+</body>
+</html>
+
